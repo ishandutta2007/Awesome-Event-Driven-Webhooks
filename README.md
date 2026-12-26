@@ -1,46 +1,43 @@
-# Awesome-Event-Driven-Webhooks
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Event-Driven Webhooks Banner" width="100%" />
+</p>
 
-## Top Event-Driven Webhooks Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Event-Driven-Webhooks/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# ⚡ Awesome Event-Driven Webhooks
 
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on Inbound & Outbound Webhook Gateways, Alert & Incident Webhook Automation, Low-Code Event Workflows, HMAC Signature Verification & Standard Webhooks, Local Webhook Tunnels & Durable Event Workers*  
+> **Curated List of SaaS/Commercial Products & Open-Source GitHub Projects for Event-Driven Webhooks, Webhook Gateways, Alert & Incident Automation, Low-Code Event Workflows, HMAC Signature Verification, and Local Webhook Tunnels.**
 
 **Last updated: December 2026**
 
-
-
 This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Event-Driven Webhooks**. These webhook brokers, workflow automation engines, alert routers, and local inspection tunnels capture real-time HTTP events from observability tools, payment gateways, CRMs, and Git forges—verifying HMAC signatures, smoothing burst traffic, transforming JSON payloads, executing multi-step conditional workflows, and guaranteeing delivery with exponential retries and dead-letter queues.
-
-
-
-**Examples** include Dynatrace Problem Notifications & Workflows (Webhooks), Svix, Hookdeck, Zapier, Make (formerly Integromat), Pipedream, Workato, Tray.ai (Tray.io), n8n Cloud, and PagerDuty Event Orchestration (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, visual event & webhook workflow engines (n8n, Activepieces, Kestra, Windmill, Automatisch, Node-RED, Huginn), bidirectional & outbound webhook gateways (Convoy, Svix OSS, Outpost, Hook0, Webhook), incident/alert webhook routers (Keep, Grafana OnCall, Shuffle), and local webhook debugging/tunneling utilities (Webhook.site OSS, Pangolin, frp, bore) — ideal for backend engineers, SREs, integration architects, and DevOps teams.
-
-
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **Event-Driven Architecture (EDA), Webhook Automation, and iPaaS** market is estimated at **$12B–$16.8B+ in 2026** (growing at **22%–31% CAGR**), driven by real-time SaaS data synchronization, AI agent orchestration, and microservices eventing. The sector exhibits a **dual structure**: it is **concentrated at the top** among enterprise hyperscalers and iPaaS giants (e.g., Dynatrace, Workato, Zapier, PagerDuty), while remaining **moderately-to-highly fragmented** across specialized mid-market, developer-first webhook gateways, and open-source self-hosted tools.
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Tier Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,126 +52,98 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Pipedream](https://pipedream.com)** | Developer-first event-driven integration platform uniting instant HTTP webhook endpoints, managed OAuth across 2,000+ APIs, and serverless Node.js/Python code execution. | **$29/mo** (Developer) / **$99/mo** billed annually (Connect Startup) | **Free forever:** 3 active workflows, daily test runtime quota (750s/day), 10 dev users on Connect | **~$20M–$22.4M Funding** (Acquired by Workday) |
 | **[Hookdeck](https://hookdeck.com)** | Event gateway and asynchronous message queue for incoming and outgoing webhooks offering burst rate-limit smoothing, payload filtering/transformations, automatic retries, and dead-letter recovery. | **$39/mo** base + usage (Team, includes 10,000 events, 7-day retention) | **Free forever:** 10,000 events/mo, 3-day retention, 5 events/sec (Outpost: 50,000 events/mo) | **~$2.7M–$5.5M Funding** (~$300K–$900K est. ARR) |
 
+---
 
+## 🔓 Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted descending by GitHub star count.*
 
-
-
-- **[n8n (`n8n-io/n8n`)](https://github.com)**  
-
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Flagship self-hostable workflow automation platform uniting instant HTTP/webhook triggers, custom response nodes, payload transformations, JavaScript/Python scripting, and 400+ SaaS/database integrations.
 
+- **[frp (`fatedier/frp`)](https://github.com/fatedier/frp)** [![GitHub stars](https://img.shields.io/github/stars/fatedier/frp?style=social&color=white)](https://github.com/fatedier/frp/stargazers)  
+  Fast reverse proxy written in Go for exposing local webhook receivers behind NAT or firewalls to the public internet over TCP, UDP, HTTP, and HTTPS.
 
+- **[Huginn (`huginn/huginn`)](https://github.com/huginn/huginn)** [![GitHub stars](https://img.shields.io/github/stars/huginn/huginn?style=social&color=white)](https://github.com/huginn/huginn/stargazers)  
+  Self-hosted system for building automated event-driven agents that monitor websites, ingest webhooks, transform JSON, and dispatch notifications.
 
-- **[Activepieces (`activepieces/activepieces`)](https://github.com)**  
+- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+  Infinitely scalable open-source orchestration and scheduling platform supporting declarative YAML workflows triggered by real-time webhooks and event streams.
 
+- **[Valkey (`valkey-io/valkey`)](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+  High-performance open-source in-memory datastore used as the backbone for distributed webhook queues, rate limiters, and idempotency caches.
+
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   Modern, TypeScript-first open-source Zapier and Make alternative featuring instant webhook triggers, extensible npm-based "Pieces" connectors, human-in-the-loop approvals, and self-hosted Docker deployment.
 
+- **[Pangolin (`fosrl/pangolin`)](https://github.com/fosrl/pangolin)** [![GitHub stars](https://img.shields.io/github/stars/fosrl/pangolin?style=social&color=white)](https://github.com/fosrl/pangolin/stargazers)  
+  Self-hosted tunneled reverse-proxy manager exposing local development or private webhook receivers securely over HTTPS without opening firewall ports.
 
+- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
+  Low-code, browser-based flow programming tool for wiring together HTTP webhook endpoints, APIs, hardware devices, and online services.
 
-- **[Convoy (`frain-dev/convoy`)](https://github.com)**  
+- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+  Open-source developer platform turning TypeScript, Python, Go, and Bash scripts into auto-generated webhook endpoints, workflows, and internal UIs.
 
-  High-performance open-source bidirectional webhooks gateway written in Go handling both incoming webhook ingestion (from Stripe, GitHub, Shopify, Dynatrace) and outgoing customer webhook fan-out at scale.
+- **[Cloudflare `cloudflared` (`cloudflare/cloudflared`)](https://github.com/cloudflare/cloudflared)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/cloudflared?style=social&color=white)](https://github.com/cloudflare/cloudflared/stargazers)  
+  Outbound-only tunnel daemon exposing local webhook servers securely through Cloudflare's edge network without opening inbound firewall ports.
 
+- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com/triggerdotdev/trigger.dev)** [![GitHub stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
+  Open-source background jobs and durable workflow engine turning incoming webhook events into long-running, fault-tolerant TypeScript tasks with no timeouts.
 
+- **[Automatisch (`automatisch/automatisch`)](https://github.com/automatisch/automatisch)** [![GitHub stars](https://img.shields.io/github/stars/automatisch/automatisch?style=social&color=white)](https://github.com/automatisch/automatisch/stargazers)  
+  Open-source business automation tool (self-hosted Zapier alternative) connecting apps and custom webhook triggers without sending data to third-party clouds.
 
-- **[Svix Open-Source (`svix/svix-webhooks`)](https://github.com)**  
+- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+  Open-source AIOps and alert management platform ingesting monitoring webhooks, deduplicating noisy alerts, and automating incident workflows.
 
-  Leading open-source outbound webhook delivery server written in Rust providing cryptographic HMAC signing, exponential-backoff retries, circuit breaking, and delivery audit logs.
+- **[Webhook (`adnanh/webhook`)](https://github.com/adnanh/webhook)** [![GitHub stars](https://img.shields.io/github/stars/adnanh/webhook?style=social&color=white)](https://github.com/adnanh/webhook/stargazers)  
+  Lightweight configurable incoming webhook server written in Go that creates HTTP endpoints to execute shell commands and pass parsed payload arguments.
 
+- **[bore (`ekzhang/bore`)](https://github.com/ekzhang/bore)** [![GitHub stars](https://img.shields.io/github/stars/ekzhang/bore?style=social&color=white)](https://github.com/ekzhang/bore/stargazers)  
+  Minimalist, ultra-fast open-source TCP tunneling tool written in Rust (self-hosted ngrok alternative) for forwarding live webhook traffic to `localhost`.
 
+- **[BullMQ (`taskforcesh/bullmq`)](https://github.com/taskforcesh/bullmq)** [![GitHub stars](https://img.shields.io/github/stars/taskforcesh/bullmq?style=social&color=white)](https://github.com/taskforcesh/bullmq/stargazers)  
+  Battle-tested Node.js message queue and batch processor backed by Redis/Valkey, implementing exponential backoff retries, rate limiting, and dead-letter queues for webhook workers.
 
-- **[Outpost (`hookdeck/outpost`)](https://github.com)**  
-
-  Modern open-source outbound event and webhook delivery engine built by Hookdeck supporting multi-destination fan-out (Webhooks, AWS SQS, RabbitMQ, GCP Pub/Sub), retries, and customer portals.
-
-
-
-- **[Hook0 (`hook0/hook0`)](https://github.com)**  
-
-  Self-hostable open-source Webhooks-as-a-Service (WaaS) platform written in Rust offering multi-tenant event subscriptions, HMAC signatures, automatic retries, and a React management UI.
-
-
-
-- **[Webhook (`adnanh/webhook`)](https://github.com)**  
-
-  Lightweight, zero-dependency open-source incoming webhook server written in Go creating HTTP endpoints that validate HMAC signatures/headers and trigger shell scripts or deployment hooks.
-
-
-
-- **[Keep (`keephq/keep`)](https://github.com)**  
-
-  Modern open-source AIOps and alert webhook router (PagerDuty Event Orchestration alternative) ingesting, deduplicating, enriching, and routing alert webhooks across Dynatrace, Prometheus, Datadog, Sentry, and Slack.
-
-
-
-- **[Grafana OnCall (`grafana/oncall`)](https://github.com)**  
-
-  Developer-first open-source incident response and webhook escalation engine receiving alert webhooks from Prometheus, Alertmanager, Datadog, and Dynatrace to drive multi-step on-call paging.
-
-
-
-- **[Shuffle (`Shuffle/Shuffle`)](https://github.com)**  
-
-  Open-source Security Orchestration, Automation, and Response (SOAR) platform turning security alert webhooks into automated enrichment, containment, and ticketing workflows.
-
-
-
-- **[Kestra (`kestra-io/kestra`) & Windmill (`windmill-labs/windmill`)](https://github.com)**  
-
-  Modern open-source event-driven orchestration and developer automation platforms reacting to incoming webhooks with YAML workflows or high-speed Rust-executed Python/TypeScript/Go scripts.
-
-
-
-- **[Automatisch (`automatisch/automatisch`)](https://github.com)**  
-
-  Open-source, self-hosted Zapier and Make alternative built with Node.js enabling organizations to connect webhooks and cloud apps while retaining full data sovereignty.
-
-
-
-- **[Node-RED (`node-red/node-red`)](https://github.com)**  
-
-  Ubiquitous open-source flow-based visual wiring tool built on Node.js with native HTTP-in/HTTP-response nodes and thousands of community plugins for rapid webhook prototyping.
-
-
-
-- **[Inngest (`inngest/inngest`) & Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com)**  
-
-  Developer-first open-source event-driven durable workflow engines turning incoming webhook events into rate-limited, fault-tolerant, multi-step TypeScript and Python background jobs.
-
-
-
-- **[Standard Webhooks (`standard-webhooks/standard-webhooks`)](https://github.com)**  
-
-  Open-source industry specification and multi-language SDK suite standardizing webhook payload envelopes, timestamp replay protection, and HMAC-SHA256 signature verification.
-
-
-
-- **[Webhook.site Open-Source (`webhooksite/webhook.site`)](https://github.com)**  
-
-  Self-hosted open-source edition of Webhook.site built with Laravel and Angular for inspecting, debugging, transforming, and forwarding incoming HTTP webhook payloads privately.
-
-
-
-- **[Redpanda Connect (`redpanda-data/connect`)](https://github.com)**  
-
+- **[Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
   Ultra-fast, single-binary open-source stream processor written in Go ingesting high-volume HTTP webhooks and routing transformed events into Kafka, NATS, SQS, PostgreSQL, or S3.
 
+- **[Webhook.site Open-Source (`webhooksite/webhook.site`)](https://github.com/webhooksite/webhook.site)** [![GitHub stars](https://img.shields.io/github/stars/webhooksite/webhook.site?style=social&color=white)](https://github.com/webhooksite/webhook.site/stargazers)  
+  Self-hosted open-source edition of Webhook.site built with Laravel and Angular for inspecting, debugging, transforming, and forwarding incoming HTTP webhook payloads privately.
 
+- **[Inngest (`inngest/inngest`)](https://github.com/inngest/inngest)** [![GitHub stars](https://img.shields.io/github/stars/inngest/inngest?style=social&color=white)](https://github.com/inngest/inngest/stargazers)  
+  Developer-first open-source event-driven durable workflow engine turning incoming webhook events into rate-limited, fault-tolerant, multi-step TypeScript and Python background jobs.
 
-- **[Pangolin (`fosrl/pangolin`) & Cloudflare `cloudflared` (`cloudflare/cloudflared`)](https://github.com)**  
+- **[Svix Open-Source (`svix/svix-webhooks`)](https://github.com/svix/svix-webhooks)** [![GitHub stars](https://img.shields.io/github/stars/svix/svix-webhooks?style=social&color=white)](https://github.com/svix/svix-webhooks/stargazers)  
+  Leading open-source outbound webhook delivery server written in Rust providing cryptographic HMAC signing, exponential-backoff retries, circuit breaking, and delivery audit logs.
 
-  Self-hosted tunneled reverse-proxy managers and outbound-only tunnel daemons exposing local development or private webhook receivers securely over HTTPS without opening firewall ports.
+- **[Convoy (`frain-dev/convoy`)](https://github.com/frain-dev/convoy)** [![GitHub stars](https://img.shields.io/github/stars/frain-dev/convoy?style=social&color=white)](https://github.com/frain-dev/convoy/stargazers)  
+  High-performance open-source bidirectional webhooks gateway written in Go handling both incoming webhook ingestion (from Stripe, GitHub, Shopify, Dynatrace) and outgoing customer webhook fan-out at scale.
 
+- **[Standard Webhooks (`standard-webhooks/standard-webhooks`)](https://github.com/standard-webhooks/standard-webhooks)** [![GitHub stars](https://img.shields.io/github/stars/standard-webhooks/standard-webhooks?style=social&color=white)](https://github.com/standard-webhooks/standard-webhooks/stargazers)  
+  Open-source industry specification and multi-language SDK suite standardizing webhook payload envelopes, timestamp replay protection, and HMAC-SHA256 signature verification.
 
+- **[Hook0 (`hook0/hook0`)](https://github.com/hook0/hook0)** [![GitHub stars](https://img.shields.io/github/stars/hook0/hook0?style=social&color=white)](https://github.com/hook0/hook0/stargazers)  
+  Open-source Webhooks-as-a-Service (WaaS) server written in Rust for SaaS applications needing reliable, signed, and observable outbound webhook delivery.
 
-- **[bore (`ekzhang/bore`) & frp (`fatedier/frp`)](https://github.com)**  
+- **[Outpost (`hookdeck/outpost`)](https://github.com/hookdeck/outpost)** [![GitHub stars](https://img.shields.io/github/stars/hookdeck/outpost?style=social&color=white)](https://github.com/hookdeck/outpost/stargazers)  
+  Modern open-source outbound event and webhook delivery engine built by Hookdeck supporting multi-destination fan-out (Webhooks, AWS SQS, RabbitMQ, GCP Pub/Sub), retries, and customer portals.
 
-  Minimalist, ultra-fast open-source TCP/HTTP tunneling tools written in Rust and Go (self-hosted ngrok alternatives) for forwarding live webhook traffic to `localhost` during development.
+---
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Event-Driven-Webhooks&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Event-Driven-Webhooks&type=date&legend=top-left)
 
-- **[Valkey (`valkey-io/valkey`) & BullMQ (`taskforcesh/bullmq`)](https://github.com)**  
+---
 
-  Battle-tested open-source in-memory datastore and distributed queue engine implementing exponential backoff retries, concurrency throttling, and dead-letter queues for webhook workers.
+## 💖 Support
+
+Thank you for exploring **Awesome Event-Driven Webhooks**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates via Pull Requests
+- 📢 **Sharing** it with your engineering, SRE, and DevOps teams
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Sponsor-ff69b4?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor ishandutta2007" /></a>
