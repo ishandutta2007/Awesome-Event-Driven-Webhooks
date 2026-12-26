@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Dynatrace Webhooks & AutomationEngine](https://dynatrace.com)**  
-
-  Enterprise observability webhook and workflow platform pushing real-time Davis AI root-cause problem notifications and custom JSON payloads into ITSM, ChatOps, and auto-remediation pipelines.
-
-
-
-- **[Svix](https://svix.com)**  
-
-  Enterprise-grade Webhooks-as-a-Service platform enabling SaaS providers to deliver signed, reliable outbound webhooks with exponential retries, delivery logs, and an embeddable customer portal.
-
-
-
-- **[Hookdeck](https://hookdeck.com)**  
-
-  Event gateway and asynchronous message queue for incoming and outgoing webhooks offering burst rate-limit smoothing, payload filtering/transformations, automatic retries, and dead-letter recovery.
-
-
-
-- **[Zapier](https://zapier.com)**  
-
-  Ubiquitous no-code automation platform connecting instant Webhooks by Zapier with 7,000+ cloud SaaS applications, multi-step filters, formatters, and conditional branching.
-
-
-
-- **[Make (formerly Integromat)](https://make.com)**  
-
-  Visual no-code/low-code event workflow platform featuring instant custom webhooks, JSON/XML parsers, iterators, error-handling routes, and thousands of SaaS app modules.
-
-
-
-- **[Pipedream](https://pipedream.com)**  
-
-  Developer-first event-driven integration platform uniting instant HTTP webhook endpoints, managed OAuth across 2,000+ APIs, and serverless Node.js/Python code execution.
-
-
-
-- **[Workato](https://workato.com)**  
-
-  Enterprise Integration Platform-as-a-Service (iPaaS) offering high-throughput HTTP webhook listeners, event-driven recipes, RBAC governance, and 1,200+ enterprise connectors.
-
-
-
-- **[Tray.ai (formerly Tray.io)](https://tray.ai)**  
-
-  Composable AI and universal iPaaS automation platform empowering enterprise teams to build multi-step webhook workflows, data transformations, and AI agent automations.
-
-
-
-- **[n8n Cloud](https://n8n.io)**  
-
-  Managed cloud hosting for the source-available n8n workflow engine uniting instant webhook triggers, visual node routing, custom JavaScript/Python code, and AI agents.
-
-
-
-- **[PagerDuty (Event Orchestration & Webhooks)](https://pagerduty.com)**  
-
-  Real-time digital operations platform ingesting monitoring webhooks, deduplicating/enriching alerts via Event Orchestration rules, and triggering outbound incident webhooks and on-call escalations.
+| Platform | Description | Starting Tier Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Dynatrace Webhooks & AutomationEngine](https://dynatrace.com)** | Enterprise observability webhook and workflow platform pushing real-time Davis AI root-cause problem notifications and custom JSON payloads into ITSM, ChatOps, and auto-remediation pipelines. | **$7/mo per host** (Foundation & Discovery) or **$29/mo per host** (Infrastructure) | **15-day free trial** (sandbox access to full observability & automation platform) | **~$13B–$15B Market Cap** (~$2.18B TTM Revenue) |
+| **[Workato](https://workato.com)** | Enterprise Integration Platform-as-a-Service (iPaaS) offering high-throughput HTTP webhook listeners, event-driven recipes, RBAC governance, and 1,200+ enterprise connectors. | **$75/mo** (Pro, 2,500 credits/mo, up to 3 users) | **Free forever:** 50,000 one-time credits; Enterprise free trials via sales | **$5.7B Valuation** (Series E) |
+| **[Zapier](https://zapier.com)** | Ubiquitous no-code automation platform connecting instant Webhooks by Zapier with 7,000+ cloud SaaS applications, multi-step filters, formatters, and conditional branching. | **$19.99/mo** billed annually ($29.99/mo monthly; Professional, 750 tasks/mo) | **Free forever:** 100 tasks/mo, 2-step Zaps only, 15-min polling | **$5.0B Valuation** (~$300M+ ARR) |
+| **[PagerDuty (Event Orchestration & Webhooks)](https://pagerduty.com)** | Real-time digital operations platform ingesting monitoring webhooks, deduplicating/enriching alerts via Event Orchestration rules, and triggering outbound incident webhooks and on-call escalations. | **$21/user/mo** billed annually ($25/user/mo monthly; Professional) | **Free forever:** up to 5 users, 1 schedule, 1 escalation policy, 100 SMS/phone notifications/mo | **~$1.3B Market Cap** (~$496M TTM Revenue) |
+| **[Tray.ai (formerly Tray.io)](https://tray.ai)** | Composable AI and universal iPaaS automation platform empowering enterprise teams to build multi-step webhook workflows, data transformations, and AI agent automations. | **$50/mo** starting (Pro/entry production, sales-led) | **Sales-led free trial** (no self-serve free tier; trial length & limits arranged via sales) | **$600M Valuation** (~$150M raised) |
+| **[Make (formerly Integromat)](https://make.com)** | Visual no-code/low-code event workflow platform featuring instant custom webhooks, JSON/XML parsers, iterators, error-handling routes, and thousands of SaaS app modules. | **$9/mo** billed annually ($12/mo monthly; Core, 10,000 credits/mo) | **Free forever:** 1,000 credits/mo, 2 active scenarios, 15-min min interval | **~$50M–€100M+ ARR** (Acquired by Celonis, $13B parent valuation) |
+| **[Svix](https://svix.com)** | Enterprise-grade Webhooks-as-a-Service platform enabling SaaS providers to deliver signed, reliable outbound webhooks with exponential retries, delivery logs, and an embeddable customer portal. | **$20/mo** (Basic; Professional starts at $490/mo) | **Free forever:** 50,000 messages/mo, 50 msg/sec, 7-day retention | **~$52M+ Est. Valuation** (~$3.4M–$5M ARR) |
+| **[n8n Cloud](https://n8n.io)** | Managed cloud hosting for the source-available n8n workflow engine uniting instant webhook triggers, visual node routing, custom JavaScript/Python code, and AI agents. | **€20/mo** (~$24/mo) billed annually (Starter, 2,500 executions/mo) | **14-day free trial** (1,000 workflow executions, Pro features); Self-hosted Community Edition is free forever | **~$20M+ Funding** (Open-core, Sequoia-backed; valuation undisclosed) |
+| **[Pipedream](https://pipedream.com)** | Developer-first event-driven integration platform uniting instant HTTP webhook endpoints, managed OAuth across 2,000+ APIs, and serverless Node.js/Python code execution. | **$29/mo** (Developer) / **$99/mo** billed annually (Connect Startup) | **Free forever:** 3 active workflows, daily test runtime quota (750s/day), 10 dev users on Connect | **~$20M–$22.4M Funding** (Acquired by Workday) |
+| **[Hookdeck](https://hookdeck.com)** | Event gateway and asynchronous message queue for incoming and outgoing webhooks offering burst rate-limit smoothing, payload filtering/transformations, automatic retries, and dead-letter recovery. | **$39/mo** base + usage (Team, includes 10,000 events, 7-day retention) | **Free forever:** 10,000 events/mo, 3-day retention, 5 events/sec (Outpost: 50,000 events/mo) | **~$2.7M–$5.5M Funding** (~$300K–$900K est. ARR) |
 
 
 
