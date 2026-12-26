@@ -56,78 +56,78 @@ The global **Event-Driven Architecture (EDA), Webhook Automation, and iPaaS** ma
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count.*
+*Sorted descending by GitHub Stars_Count.*
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Flagship self-hostable workflow automation platform uniting instant HTTP/webhook triggers, custom response nodes, payload transformations, JavaScript/Python scripting, and 400+ SaaS/database integrations.
 
-- **[frp (`fatedier/frp`)](https://github.com/fatedier/frp)** [![GitHub stars](https://img.shields.io/github/stars/fatedier/frp?style=social&color=white)](https://github.com/fatedier/frp/stargazers)  
+- **[frp (`fatedier/frp`)](https://github.com/fatedier/frp)** [![GitHub_Stars](https://img.shields.io/github/stars/fatedier/frp?style=social&color=white)](https://github.com/fatedier/frp/stargazers)  
   Fast reverse proxy written in Go for exposing local webhook receivers behind NAT or firewalls to the public internet over TCP, UDP, HTTP, and HTTPS.
 
-- **[Huginn (`huginn/huginn`)](https://github.com/huginn/huginn)** [![GitHub stars](https://img.shields.io/github/stars/huginn/huginn?style=social&color=white)](https://github.com/huginn/huginn/stargazers)  
+- **[Huginn (`huginn/huginn`)](https://github.com/huginn/huginn)** [![GitHub_Stars](https://img.shields.io/github/stars/huginn/huginn?style=social&color=white)](https://github.com/huginn/huginn/stargazers)  
   Self-hosted system for building automated event-driven agents that monitor websites, ingest webhooks, transform JSON, and dispatch notifications.
 
-- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub_Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
   Infinitely scalable open-source orchestration and scheduling platform supporting declarative YAML workflows triggered by real-time webhooks and event streams.
 
-- **[Valkey (`valkey-io/valkey`)](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+- **[Valkey (`valkey-io/valkey`)](https://github.com/valkey-io/valkey)** [![GitHub_Stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
   High-performance open-source in-memory datastore used as the backbone for distributed webhook queues, rate limiters, and idempotency caches.
 
-- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   Modern, TypeScript-first open-source Zapier and Make alternative featuring instant webhook triggers, extensible npm-based "Pieces" connectors, human-in-the-loop approvals, and self-hosted Docker deployment.
 
-- **[Pangolin (`fosrl/pangolin`)](https://github.com/fosrl/pangolin)** [![GitHub stars](https://img.shields.io/github/stars/fosrl/pangolin?style=social&color=white)](https://github.com/fosrl/pangolin/stargazers)  
+- **[Pangolin (`fosrl/pangolin`)](https://github.com/fosrl/pangolin)** [![GitHub_Stars](https://img.shields.io/github/stars/fosrl/pangolin?style=social&color=white)](https://github.com/fosrl/pangolin/stargazers)  
   Self-hosted tunneled reverse-proxy manager exposing local development or private webhook receivers securely over HTTPS without opening firewall ports.
 
-- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
+- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub_Stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
   Low-code, browser-based flow programming tool for wiring together HTTP webhook endpoints, APIs, hardware devices, and online services.
 
-- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub_Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   Open-source developer platform turning TypeScript, Python, Go, and Bash scripts into auto-generated webhook endpoints, workflows, and internal UIs.
 
-- **[Cloudflare `cloudflared` (`cloudflare/cloudflared`)](https://github.com/cloudflare/cloudflared)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/cloudflared?style=social&color=white)](https://github.com/cloudflare/cloudflared/stargazers)  
+- **[Cloudflare `cloudflared` (`cloudflare/cloudflared`)](https://github.com/cloudflare/cloudflared)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudflare/cloudflared?style=social&color=white)](https://github.com/cloudflare/cloudflared/stargazers)  
   Outbound-only tunnel daemon exposing local webhook servers securely through Cloudflare's edge network without opening inbound firewall ports.
 
-- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com/triggerdotdev/trigger.dev)** [![GitHub stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
+- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com/triggerdotdev/trigger.dev)** [![GitHub_Stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
   Open-source background jobs and durable workflow engine turning incoming webhook events into long-running, fault-tolerant TypeScript tasks with no timeouts.
 
-- **[Automatisch (`automatisch/automatisch`)](https://github.com/automatisch/automatisch)** [![GitHub stars](https://img.shields.io/github/stars/automatisch/automatisch?style=social&color=white)](https://github.com/automatisch/automatisch/stargazers)  
+- **[Automatisch (`automatisch/automatisch`)](https://github.com/automatisch/automatisch)** [![GitHub_Stars](https://img.shields.io/github/stars/automatisch/automatisch?style=social&color=white)](https://github.com/automatisch/automatisch/stargazers)  
   Open-source business automation tool (self-hosted Zapier alternative) connecting apps and custom webhook triggers without sending data to third-party clouds.
 
-- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub_Stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
   Open-source AIOps and alert management platform ingesting monitoring webhooks, deduplicating noisy alerts, and automating incident workflows.
 
-- **[Webhook (`adnanh/webhook`)](https://github.com/adnanh/webhook)** [![GitHub stars](https://img.shields.io/github/stars/adnanh/webhook?style=social&color=white)](https://github.com/adnanh/webhook/stargazers)  
+- **[Webhook (`adnanh/webhook`)](https://github.com/adnanh/webhook)** [![GitHub_Stars](https://img.shields.io/github/stars/adnanh/webhook?style=social&color=white)](https://github.com/adnanh/webhook/stargazers)  
   Lightweight configurable incoming webhook server written in Go that creates HTTP endpoints to execute shell commands and pass parsed payload arguments.
 
-- **[bore (`ekzhang/bore`)](https://github.com/ekzhang/bore)** [![GitHub stars](https://img.shields.io/github/stars/ekzhang/bore?style=social&color=white)](https://github.com/ekzhang/bore/stargazers)  
+- **[bore (`ekzhang/bore`)](https://github.com/ekzhang/bore)** [![GitHub_Stars](https://img.shields.io/github/stars/ekzhang/bore?style=social&color=white)](https://github.com/ekzhang/bore/stargazers)  
   Minimalist, ultra-fast open-source TCP tunneling tool written in Rust (self-hosted ngrok alternative) for forwarding live webhook traffic to `localhost`.
 
-- **[BullMQ (`taskforcesh/bullmq`)](https://github.com/taskforcesh/bullmq)** [![GitHub stars](https://img.shields.io/github/stars/taskforcesh/bullmq?style=social&color=white)](https://github.com/taskforcesh/bullmq/stargazers)  
+- **[BullMQ (`taskforcesh/bullmq`)](https://github.com/taskforcesh/bullmq)** [![GitHub_Stars](https://img.shields.io/github/stars/taskforcesh/bullmq?style=social&color=white)](https://github.com/taskforcesh/bullmq/stargazers)  
   Battle-tested Node.js message queue and batch processor backed by Redis/Valkey, implementing exponential backoff retries, rate limiting, and dead-letter queues for webhook workers.
 
-- **[Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
+- **[Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
   Ultra-fast, single-binary open-source stream processor written in Go ingesting high-volume HTTP webhooks and routing transformed events into Kafka, NATS, SQS, PostgreSQL, or S3.
 
-- **[Webhook.site Open-Source (`webhooksite/webhook.site`)](https://github.com/webhooksite/webhook.site)** [![GitHub stars](https://img.shields.io/github/stars/webhooksite/webhook.site?style=social&color=white)](https://github.com/webhooksite/webhook.site/stargazers)  
+- **[Webhook.site Open-Source (`webhooksite/webhook.site`)](https://github.com/webhooksite/webhook.site)** [![GitHub_Stars](https://img.shields.io/github/stars/webhooksite/webhook.site?style=social&color=white)](https://github.com/webhooksite/webhook.site/stargazers)  
   Self-hosted open-source edition of Webhook.site built with Laravel and Angular for inspecting, debugging, transforming, and forwarding incoming HTTP webhook payloads privately.
 
-- **[Inngest (`inngest/inngest`)](https://github.com/inngest/inngest)** [![GitHub stars](https://img.shields.io/github/stars/inngest/inngest?style=social&color=white)](https://github.com/inngest/inngest/stargazers)  
+- **[Inngest (`inngest/inngest`)](https://github.com/inngest/inngest)** [![GitHub_Stars](https://img.shields.io/github/stars/inngest/inngest?style=social&color=white)](https://github.com/inngest/inngest/stargazers)  
   Developer-first open-source event-driven durable workflow engine turning incoming webhook events into rate-limited, fault-tolerant, multi-step TypeScript and Python background jobs.
 
-- **[Svix Open-Source (`svix/svix-webhooks`)](https://github.com/svix/svix-webhooks)** [![GitHub stars](https://img.shields.io/github/stars/svix/svix-webhooks?style=social&color=white)](https://github.com/svix/svix-webhooks/stargazers)  
+- **[Svix Open-Source (`svix/svix-webhooks`)](https://github.com/svix/svix-webhooks)** [![GitHub_Stars](https://img.shields.io/github/stars/svix/svix-webhooks?style=social&color=white)](https://github.com/svix/svix-webhooks/stargazers)  
   Leading open-source outbound webhook delivery server written in Rust providing cryptographic HMAC signing, exponential-backoff retries, circuit breaking, and delivery audit logs.
 
-- **[Convoy (`frain-dev/convoy`)](https://github.com/frain-dev/convoy)** [![GitHub stars](https://img.shields.io/github/stars/frain-dev/convoy?style=social&color=white)](https://github.com/frain-dev/convoy/stargazers)  
+- **[Convoy (`frain-dev/convoy`)](https://github.com/frain-dev/convoy)** [![GitHub_Stars](https://img.shields.io/github/stars/frain-dev/convoy?style=social&color=white)](https://github.com/frain-dev/convoy/stargazers)  
   High-performance open-source bidirectional webhooks gateway written in Go handling both incoming webhook ingestion (from Stripe, GitHub, Shopify, Dynatrace) and outgoing customer webhook fan-out at scale.
 
-- **[Standard Webhooks (`standard-webhooks/standard-webhooks`)](https://github.com/standard-webhooks/standard-webhooks)** [![GitHub stars](https://img.shields.io/github/stars/standard-webhooks/standard-webhooks?style=social&color=white)](https://github.com/standard-webhooks/standard-webhooks/stargazers)  
+- **[Standard Webhooks (`standard-webhooks/standard-webhooks`)](https://github.com/standard-webhooks/standard-webhooks)** [![GitHub_Stars](https://img.shields.io/github/stars/standard-webhooks/standard-webhooks?style=social&color=white)](https://github.com/standard-webhooks/standard-webhooks/stargazers)  
   Open-source industry specification and multi-language SDK suite standardizing webhook payload envelopes, timestamp replay protection, and HMAC-SHA256 signature verification.
 
-- **[Hook0 (`hook0/hook0`)](https://github.com/hook0/hook0)** [![GitHub stars](https://img.shields.io/github/stars/hook0/hook0?style=social&color=white)](https://github.com/hook0/hook0/stargazers)  
+- **[Hook0 (`hook0/hook0`)](https://github.com/hook0/hook0)** [![GitHub_Stars](https://img.shields.io/github/stars/hook0/hook0?style=social&color=white)](https://github.com/hook0/hook0/stargazers)  
   Open-source Webhooks-as-a-Service (WaaS) server written in Rust for SaaS applications needing reliable, signed, and observable outbound webhook delivery.
 
-- **[Outpost (`hookdeck/outpost`)](https://github.com/hookdeck/outpost)** [![GitHub stars](https://img.shields.io/github/stars/hookdeck/outpost?style=social&color=white)](https://github.com/hookdeck/outpost/stargazers)  
+- **[Outpost (`hookdeck/outpost`)](https://github.com/hookdeck/outpost)** [![GitHub_Stars](https://img.shields.io/github/stars/hookdeck/outpost?style=social&color=white)](https://github.com/hookdeck/outpost/stargazers)  
   Modern open-source outbound event and webhook delivery engine built by Hookdeck supporting multi-destination fan-out (Webhooks, AWS SQS, RabbitMQ, GCP Pub/Sub), retries, and customer portals.
 
 ---
